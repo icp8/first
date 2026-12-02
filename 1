@@ -1,0 +1,24 @@
+def calc():
+    print("====简易计算器====")
+    a = float(input("请输入第一个数字："))
+    op = input("请输入运算符 + - * /：")
+    b = float(input("请输入第二个数字："))
+
+    if op == "+":
+        res = a + b
+    elif op == "-":
+        res = a - b
+    elif op == "*":
+        res = a * b
+    elif op == "/":
+        if b == 0:
+            print("除数不能为0！")
+            return
+        res = a / b
+    else:
+        print("运算符错误")
+        return
+    print(f"结果：{a} {op} {b} = {res}")
+
+if __name__ == "__main__":
+    calc()
